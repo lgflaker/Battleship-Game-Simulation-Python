@@ -1,0 +1,64 @@
+#Test 1 (error)
+# this tests whether the program can detect a correct fleet composition 
+#(duplicate ship)
+A 0 7 4 7	 	 
+P 4 2 5 2	 	 
+D 7 5 7 3	 	 
+B 2 2 2 5	 	 
+A 0 9 4 9
+#end of test
+
+#Test 2 (error)
+# this tests whether the program can detect overlapping ships.
+A 0 7 4 7	 	 
+P 4 2 5 2	 	 
+D 7 5 7 3	 	 
+B 2 2 2 5	 	 
+S 0 7 2 7
+#end of test
+
+#test 3 (edge case)
+#this tests whether the program can handle an empty file
+(empty file)
+#end of test
+
+#test 4 (regular)
+#this tests the programs behavior on a correctly formated placement file.
+#placement.txt
+A 0 7 4 7	 	 
+P 4 2 5 2	 	 
+D 7 5 7 3	 	 
+B 2 2 2 5	 	 
+S 9 9 9 7
+#end of test
+
+#test 5 (regular)
+# this tests the programs behavior on a placement file along with a guess file.
+#guess.txt
+1 7
+0 7
+4 3
+9 4
+2 7
+97 63
+2 3
+3 7
+4 7
+1 1
+2 2
+6 4
+7 4
+2 4
+2 5
+4 2
+5 2
+7 3
+3 8
+7 5
+7 7
+20 3
+9 7
+7 6
+9 8
+9 9
+#end of test
